@@ -1,4 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0891b2"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">OA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="0.3" y2="1">
+      <stop stop-color="#33424F"/>
+      <stop offset="0.5" stop-color="#172630"/>
+      <stop offset="1" stop-color="#0B141D"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#566772"/>
+      <stop offset="1" stop-color="#10212C"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="0.35" y2="1">
+      <stop stop-color="#0A222E"/>
+      <stop offset="1" stop-color="#18454F"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0.15" y2="1">
+      <stop stop-color="#E7FFF9"/>
+      <stop offset="1" stop-color="#88EADF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#case)" stroke="url(#edge)" stroke-width="6" d="
+    M388 98 H636 C737 98 788 98 843 135
+    C862 148 876 162 889 181 C926 236 926 287 926 388
+    V636 C926 737 926 788 889 843 C876 862 862 876 843 889
+    C788 926 737 926 636 926 H388 C287 926 236 926 181 889
+    C162 876 148 862 135 843 C98 788 98 737 98 636
+    V388 C98 287 98 236 135 181 C148 162 162 148 181 135
+    C236 98 287 98 388 98 Z"/>
+  <path fill="url(#lens)" d="
+    M227 396 H474 L449 601 Q431 647 371 647 H324 Q267 647 253 578 Z
+    M797 396 H550 L575 601 Q593 647 653 647 H700 Q757 647 771 578 Z"/>
+  <path fill="url(#frame)" fill-rule="evenodd" d="
+    M188 391 Q188 370 208 367 C310 351 407 356 468 376
+    Q512 391 556 376 C617 356 714 351 816 367
+    Q836 370 836 391 V420 Q836 431 825 439
+    Q810 450 807 472 L788 579 C775 648 743 671 677 671
+    H652 C583 671 549 642 536 572 L520 486
+    Q512 459 504 486 L488 572 C475 642 441 671 372 671
+    H347 C281 671 249 648 236 579 L217 472
+    Q214 450 199 439 Q188 431 188 420 Z
+    M277 428 C306 414 403 415 430 431 Q456 446 448 489
+    L433 565 C426 602 408 613 368 613 H344
+    C311 613 296 602 289 565 L272 474 Q266 441 277 428 Z
+    M747 428 C718 414 621 415 594 431 Q568 446 576 489
+    L591 565 C598 602 616 613 656 613 H680
+    C713 613 728 602 735 565 L752 474 Q758 441 747 428 Z"/>
+  <circle cx="663" cy="511" r="42" fill="#32E5CD"/>
+  <circle cx="653" cy="500" r="14" fill="#D8FFF7"/>
 </svg>
