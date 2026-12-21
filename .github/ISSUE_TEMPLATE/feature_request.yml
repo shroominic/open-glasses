@@ -1,0 +1,22 @@
+name: Feature request
+description: Propose a change to how Open Glasses works.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe the current limitation. Use fictional examples without private information.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: How should the app behave?
+      description: Give an example of how to verify that the change works.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and permissions
+      description: Would this change what the app stores, sends, plays aloud or allows an agent to do?

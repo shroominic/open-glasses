@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible problem in Open Glasses.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove all URLs with keys, login callbacks, private network details and personal media.
+        For a possible security issue, follow the [security policy](https://github.com/shroominic/open-glasses/blob/main/SECURITY.md).
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the macOS version, Apple silicon or Intel, and app version or short commit ID.
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Stream source
+      options:
+        - Built-in test stream
+        - Local RTMP
+        - Temporary internet relay
+        - Tailscale
+        - No stream or other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include relevant switches and settings. If possible, reproduce with the built-in test stream.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+      description: Include any sanitized error message and how often the problem occurs.
+    validations:
+      required: true

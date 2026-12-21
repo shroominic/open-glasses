@@ -1,0 +1,19 @@
+#!/bin/bash
+# Optional. Check the index so that partial commits work as expected.
+set -euo pipefail
+git diff --cached --check
+while IFS= read -r -d '' file; do
+  case "$file" in
+    *.swift)
+      git show ":$file" | swift format lint --strict --assume-filename "$file" -
+      ;;
+    *.py)
+      if [[ ! -x .venv/bin/ruff ]]; then
+        echo "Run make setup to install Ruff." >&2
+        exit 1
+      fi
+      git show ":$file" | .venv/bin/ruff format --check --stdin-filename "$file" -
+      git show ":$file" | .venv/bin/ruff check --stdin-filename "$file" -
+      ;;
+  esac
+done < <(git diff --cached --name-only --diff-filter=ACMR -z)
