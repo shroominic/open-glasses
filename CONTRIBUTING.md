@@ -26,6 +26,12 @@ After a full build, use `./scripts/build.sh --ui-only` for Swift changes. For op
 
 The public ngrok test is opt-in and excluded from CI. Running it opens a public TCP endpoint with synthetic media and can count against your ngrok limits. Standard tests use mocked external services and local peers.
 
+## Ideas for a first contribution
+
+- Add a synthetic audio device to `ReplyOutputTests.swift` for a localized glasses name. Check that similar headphones do not match.
+- Add a visual memory test with a short scene change near the five-minute cutoff. Use generated frames and a controlled clock.
+- Try the built-in test stream with VoiceOver. Improve the description of an ambiguous control and describe the keyboard path in the pull request.
+
 ## Find the code
 
 | Change | Start here | Focused check |
@@ -50,6 +56,6 @@ For a possible vulnerability, follow the [security reporting instructions](SECUR
 
 ## Review and conduct
 
-A maintainer reviews changes to `main`. Keep discussions respectful and specific to the change. Describe failures with reproducible examples. Give contributors time to respond, and keep personal information private.
+A maintainer reviews changes to `main`. Follow the [code of conduct](CODE_OF_CONDUCT.md) in issues, reviews and discussions.
 
 Changes should preserve local viewing without sign-in and require an explicit choice before sharing media. If a service changes, fail clearly and keep local viewing available. Document any new permissions, external services or compatibility limits. By submitting a contribution, you agree to license it under this project's [MIT License](LICENSE).

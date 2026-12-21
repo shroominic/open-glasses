@@ -4,7 +4,7 @@
 
 If a problem can expose a stream, leak a credential, bypass an approval or cause an unintended action, keep the details private.
 
-1. Use [Report a vulnerability](https://github.com/shroominic/open-glasses/security/advisories/new) if available. If the form is unavailable, open a public issue asking the maintainer for a private contact method. Omit all vulnerability details from that issue.
+1. Use [Report a vulnerability](https://github.com/shroominic/open-glasses/security/advisories/new) to open a private report on GitHub. Do not include vulnerability details in a public issue.
 2. In the private report, include the affected commit, macOS version, required settings, expected behavior, observed behavior and impact. Provide a minimal reproduction with generated media and dummy values.
 3. Remove tokens, OAuth callbacks, stream URLs, identifying device names, chat content and personal images. A private report does not require access to your account or device.
 

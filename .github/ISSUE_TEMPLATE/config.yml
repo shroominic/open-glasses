@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/shroominic/open-glasses/security/advisories/new
+    about: Keep stream keys, private footage and account details out of public issues.
